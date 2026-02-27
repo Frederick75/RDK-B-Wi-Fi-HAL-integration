@@ -1,0 +1,12 @@
+[Unit]
+Description=RDK-B Wi-Fi HAL Daemon (template)
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/rdkb_wifi_hal_daemon
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
